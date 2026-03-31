@@ -1,0 +1,34 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+.kiro/
+.cursor/
+
+# Backend
+backend/target/
+backend/*.log
+backend/logs/
+
+# Frontend
+frontend-admin/node_modules/
+frontend-admin/dist/
+frontend-admin/.env.local
+frontend-admin/.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.tar
+
+# Temp
+*.tmp
+*.temp

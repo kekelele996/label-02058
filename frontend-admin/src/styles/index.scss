@@ -1,0 +1,199 @@
+// 主题色变量
+$primary-color: #7FB8B0;
+$primary-hover: #6AA8A0;
+$primary-active: #5A9890;
+$success-color: #A1C4A3;
+$warning-color: #E6A23C;
+$danger-color: #D47C79;
+$info-color: #909399;
+
+$bg-color: #F2F7F6;
+$card-color: #FFFFFF;
+$text-primary: #2E3634;
+$text-secondary: #757E7B;
+$border-color: #DCE4E2;
+
+// 全局样式
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 14px;
+  color: $text-primary;
+  background-color: $bg-color;
+}
+
+// Element Plus 主题覆盖
+:root {
+  --el-color-primary: #{$primary-color};
+  --el-color-primary-light-3: #A6CEC8;
+  --el-color-primary-light-5: #BFD9D5;
+  --el-color-primary-light-7: #D9E8E5;
+  --el-color-primary-light-8: #E5EFED;
+  --el-color-primary-light-9: #F0F6F5;
+  --el-color-primary-dark-2: #{$primary-active};
+  --el-color-success: #{$success-color};
+  --el-color-danger: #{$danger-color};
+  --el-bg-color: #{$bg-color};
+  --el-fill-color-blank: #{$card-color};
+  --el-border-color: #{$border-color};
+  --el-text-color-primary: #{$text-primary};
+  --el-text-color-regular: #{$text-secondary};
+}
+
+// 卡片样式
+.card {
+  background: $card-color;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+// 页面容器
+.page-container {
+  padding: 24px;
+  min-height: calc(100vh - 60px);
+}
+
+// 搜索栏
+.search-bar {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 16px;
+  margin-bottom: 20px;
+  padding: 20px;
+  background: $card-color;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  align-items: center;
+}
+
+// 表格容器
+.table-container {
+  background: $card-color;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+
+  .el-table {
+    width: 100% !important;
+  }
+}
+
+// 分页
+.pagination-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+// 统计卡片
+.stat-card {
+  background: $card-color;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  
+  .stat-title {
+    font-size: 14px;
+    color: $text-secondary;
+    margin-bottom: 8px;
+  }
+  
+  .stat-value {
+    font-size: 28px;
+    font-weight: 600;
+    color: $text-primary;
+  }
+  
+  .stat-icon {
+    font-size: 40px;
+    color: $primary-color;
+    opacity: 0.8;
+  }
+}
+
+// 状态标签
+.status-tag {
+  &.pending {
+    background-color: #FDF6EC;
+    color: #E6A23C;
+  }
+  &.processing {
+    background-color: #ECF5FF;
+    color: #409EFF;
+  }
+  &.completed {
+    background-color: #F0F9EB;
+    color: #67C23A;
+  }
+  &.cancelled {
+    background-color: #FEF0F0;
+    color: #F56C6C;
+  }
+}
+
+// 按钮悬浮效果
+.el-button--primary {
+  &:hover {
+    background-color: $primary-hover;
+    border-color: $primary-hover;
+  }
+  &:active {
+    background-color: $primary-active;
+    border-color: $primary-active;
+  }
+}
+
+// 表格行悬浮
+.el-table__row:hover {
+  background-color: rgba($primary-color, 0.05);
+}
+
+// 面包屑
+.breadcrumb-container {
+  margin-bottom: 20px;
+}
+
+// 表单标签
+.el-form-item__label {
+  color: $text-primary;
+  font-weight: 500;
+}
+
+// 输入框聚焦
+.el-input__wrapper:focus-within {
+  box-shadow: 0 0 0 1px $primary-color inset;
+}
+
+// 对话框
+.el-dialog {
+  border-radius: 8px;
+  
+  .el-dialog__header {
+    border-bottom: 1px solid $border-color;
+    padding-bottom: 16px;
+  }
+  
+  .el-dialog__footer {
+    border-top: 1px solid $border-color;
+    padding-top: 16px;
+  }
+}
+
+// 消息提示样式
+.el-message {
+  border-radius: 8px;
+  
+  &.el-message--success {
+    background-color: #F0F9EB;
+    border-color: #E1F3D8;
+  }
+  
+  &.el-message--error {
+    background-color: #FEF0F0;
+    border-color: #FDE2E2;
+  }
+}
